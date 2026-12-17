@@ -8,7 +8,9 @@ const inter = Inter({ subsets: ['latin'] });
 // ... (metadata omitted for brevity but actually replacement matches)
 
 export const metadata: Metadata = {
-  title: 'Livestock Haulers Hub',
+  icons: {"icon":"/livestockhaulers.png"},
+
+  title: "livestockhaulers",
   description: 'The premier network for livestock haulers and breeders.',
 };
 

@@ -5,7 +5,7 @@ import Load from "@/models/Load";
 import Interest from "@/models/Interest";
 import { LoadStatus, InterestStatus, UserRole } from "@/lib/types";
 import { getServerSession } from "next-auth/next";
-import { authOptions } from "../api/auth/[...nextauth]/route";
+import { authOptions } from "@/lib/auth-options";
 
 export async function postLoad(formData: FormData) {
   const session = await getServerSession(authOptions);
